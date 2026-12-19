@@ -19,7 +19,7 @@ Email **support@playinkshire.com** from the email address on your InkShire accou
 
 ## What gets deleted
 
-- Your account: your email address and your Google or Apple sign-in.
+- Your account: your email address, your Google or Apple sign-in (with the name and picture link Google sent, if you used it), and your signed-in devices.
 - Your synced shire: journal entries and prompt answers, materials, buildings, decorations and unlocked villages.
 - Your purchase records stored with your shire.
 
@@ -33,4 +33,4 @@ Email **support@playinkshire.com** from the email address on your InkShire accou
 
 You can also ask us to delete only your writing or other data without deleting your account. Email us at the address above.
 
-See the [privacy policy](privacy) for more.
+See the [Privacy Policy](privacy) for how long each kind of information is kept, and the [Terms of Service](terms) for the rules on purchases and accounts.
