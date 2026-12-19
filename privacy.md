@@ -43,7 +43,7 @@ Our [Terms of Service](terms) cover the rules for using InkShire.
 
 ### If you play without an account
 
-Your journal entries, prompt answers, shire name, materials, buildings, decorations and settings are saved only on your device. We don't receive them. The exceptions are the purchases, usage data and crash reports described below, which work the same with or without an account.
+Your journal entries, prompt answers, shire name, materials, buildings, decorations and settings are saved only on your device. We don't receive them. The exceptions are the shop connection, usage data and crash reports described below, which work the same with or without an account.
 
 Your device's own backup, such as iCloud or Google's backup, may include InkShire's data. Apple or Google runs that backup, and you control it in your device's settings.
 
@@ -60,11 +60,13 @@ Your device's own backup, such as iCloud or Google's backup, may include InkShir
 
 We never receive your Google or Apple password. InkShire doesn't have passwords of its own.
 
-### Purchases
+### The shop and purchases
 
 Payments are handled entirely by the Apple App Store or Google Play. **We never receive your card number, bank details or billing address.**
 
-We and RevenueCat, the service we use to check purchases, receive the item you bought, the store's transaction or order number, the time, the country or currency of the store, and whether it was refunded. This is stored under an ID: your InkShire account ID if you're signed in, or a random one if you aren't. RevenueCat also receives basic technical information, such as your device's type, system version and IP address, when the app contacts it.
+We use a service called RevenueCat to run the shop and check purchases. The mobile apps connect to it once your shire is open, **even if you never buy anything**, so that the shop works and missing purchases can be found. It receives an ID, which is your InkShire account ID if you're signed in or a random one if you aren't, along with technical information such as your device's type, system version, app version and IP address. It may work out your country from your connection, but not a more exact location.
+
+If you buy something, we and RevenueCat also receive the item you bought, the store's transaction or order number, the time, the price and currency, and whether it was refunded.
 
 ### Usage data, only if you agree
 
@@ -77,7 +79,7 @@ InkShire asks whether it may count how the game is played. **If you don't say ye
 - whether you're signed in, the sign-in method you used, and when settings such as music or reminders change; and
 - your device's type, model and system version, the app version, screen size, language and time zone.
 
-This is stored under a random ID made for your copy of the app. It isn't connected to your name, email address or InkShire account. **It never includes your writing, titles or your shire's name.** We don't record your screen, and we don't use your connection to work out where you are. PostHog, which stores this for us, is set not to keep your IP address.
+This is stored under a random ID made for your copy of the app. It isn't connected to your name, email address or InkShire account. **It never includes your writing, titles or your shire's name.** We don't record your screen, and we don't use this data to work out where you are. PostHog, which stores it for us, is set not to keep your IP address.
 
 ### Crash reports
 
@@ -101,7 +103,7 @@ If you play without an account, that writing stays on your device. If you use an
 
 ### What we don't collect
 
-InkShire doesn't collect your precise location, contacts, photos, microphone or camera recordings, health data from your device, or advertising ID. We don't buy information about you, or receive it from data brokers or advertisers.
+InkShire doesn't collect your precise location, or ask for permission to use your location. It also doesn't collect your contacts, photos, microphone or camera recordings, health data from your device, or advertising ID. We don't buy information about you, or receive it from data brokers or advertisers.
 
 ## 2. How we use information
 
@@ -134,7 +136,7 @@ Some laws, including those of the European Economic Area (EEA), the UK and Switz
 | --- | --- |
 | Run your account, save and sync your shire, send sign-in codes | **Contract**: we need to do this to give you the service you asked for |
 | Store sensitive things you choose to write in a journal saved online | **Your explicit consent**, given by choosing to write and save them to your account |
-| Check, deliver and restore purchases | **Contract** |
+| Connect to the shop, and check, deliver and restore purchases | **Contract**, and **legitimate interests**: keeping the shop working and preventing fraud |
 | Count how the game is played | **Your consent**, which you can withdraw at any time |
 | Collect crash reports | **Legitimate interests**: keeping the game working. You can object by turning them off |
 | Keep server logs and sessions, and prevent fraud and abuse | **Legitimate interests**: keeping InkShire and its players safe |
@@ -152,7 +154,7 @@ You can withdraw consent at any time. This doesn't affect what was done before y
 | Company | What it does for InkShire | What it handles |
 | --- | --- | --- |
 | [Supabase](https://supabase.com/privacy) | Database, sign-in and server | Account, shire, writing, purchase records, server logs |
-| [RevenueCat](https://www.revenuecat.com/privacy) | Checks purchases | Purchase records, account ID or random ID, device details |
+| [RevenueCat](https://www.revenuecat.com/privacy) | Runs the shop and checks purchases | Account ID or random ID, device details, country, purchase records |
 | [Resend](https://resend.com/legal/privacy-policy) | Sends sign-in emails | Email address, sign-in code emails |
 | [PostHog](https://posthog.com/privacy) | Stores usage data, in the EU | Usage data, if you agreed |
 | [Sentry](https://sentry.io/privacy/) | Stores crash reports, in the EU | Crash reports, unless you turned them off |
@@ -199,7 +201,7 @@ Wherever it is, we protect it as this policy describes. When the law requires a 
 | A piece of writing you delete | The text is erased from your account when the deletion syncs. An empty marker stays until you delete your account, so that another device doesn't bring the piece back |
 | Sessions | Until you sign out, the session ends, or you delete your account |
 | Purchase records with your shire | Until you delete your account |
-| Purchase records at RevenueCat, Apple and Google | As long as they're needed for accounting, refunds and the law |
+| Shop and purchase records at RevenueCat, Apple and Google | As long as they're needed for accounting, refunds and the law |
 | Server logs | Usually no longer than a week |
 | Usage data | About one year |
 | Crash reports | No longer than 90 days |
@@ -210,7 +212,7 @@ When you delete your account, your account, your synced shire and your writing a
 These things can remain after you delete your account:
 
 - a record that a store purchase has already been credited, holding only the store's transaction number and the time, so that one purchase can't be credited twice;
-- purchase records held by RevenueCat, Apple and Google;
+- shop and purchase records held by RevenueCat, Apple and Google;
 - usage data and crash reports, which aren't connected to your account, so we can't tell which are yours;
 - emails you've sent us, unless you ask us to delete them;
 - anything the law requires us to keep; and
@@ -314,7 +316,7 @@ This table uses the categories in California's privacy law, and covers the last 
 | Commercial information | Yes | InkShire purchases |
 | Biometric information | No | |
 | Internet or similar activity | Yes | Usage data if you agreed, crash reports, server logs |
-| Geolocation | No | We don't work out your location from your IP address |
+| Geolocation | Country only | RevenueCat may work out your country from your connection. No precise location |
 | Audio, visual or similar information | Yes | Only the profile picture link that comes with Google sign-in |
 | Professional or employment information | No | |
 | Education information | No | |
