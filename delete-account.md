@@ -27,6 +27,7 @@ Email **support@playinkshire.com** from the email address on your InkShire accou
 
 - A record that a store purchase has already been credited, with nothing that links it to you, so one purchase can't be credited twice.
 - Purchase records kept by RevenueCat, Google Play and the Apple App Store for accounting, refunds and the law.
+- Usage data and crash reports, if your app sent any. They're stored without your name, email or account, so we can't tell which are yours.
 - Short-lived server logs, which are deleted after a short time.
 - The copy of your shire on your own device. Erase it in Settings, or uninstall the app, to remove it.
 

@@ -12,12 +12,13 @@ InkShire is a journaling game made by Ahnaf Al Rafi, an independent developer in
 
 - You can play InkShire without an account. Your shire and your writing then stay on your device.
 - If you make an account, your shire and your writing are saved on our server so you can use them on other devices.
-- We don't show ads, we don't use analytics or tracking tools, and we never sell your information.
+- We count how the game is played only if you say yes, and never what you write.
+- We don't show ads, we don't track you across other apps or websites, and we never sell your information.
 - You can delete your account at any time in the app: **Settings → Delete account**.
 
 ## Without an account
 
-Everything you do in InkShire (your journal entries, prompt answers, materials, buildings, decorations and settings) is saved only on your device. We don't receive it. If you uninstall the app or erase your shire without an account, it's gone.
+Everything you do in InkShire (your journal entries, prompt answers, materials, buildings, decorations and settings) is saved only on your device. We don't receive it, apart from the usage data and crash reports described below. If you uninstall the app or erase your shire without an account, it's gone.
 
 ## With an account
 
@@ -38,9 +39,19 @@ InkShire sells optional one-time items (material packs and early access to villa
 
 To check that a purchase is real and give you what you bought, we use RevenueCat. RevenueCat receives the store's receipt for the purchase and an ID for you (a random ID, or your InkShire account ID if you're signed in). We store a record of each purchase with your shire.
 
+## Usage data, only if you agree
+
+InkShire asks once whether it may count how it's played. If you say yes, we collect which screens you open, steps in the game (such as a quest finished, with its rough length, or a building built), the steps of a purchase, your phone's model and system version, and when you play. This is stored under a random ID for your copy of the app, not your name, email or account, and we don't work out your location.
+
+It never includes your writing, its titles or your shire's name, and we never record your screen. If you say no, nothing is collected and the game works the same. You can change your answer at any time in **Settings → Privacy**. Turning it off also removes the random ID from your device.
+
+## Crash reports
+
+When something goes wrong, InkShire sends a report of the error, the screen it happened on, and your phone's model and system version, so we can fix it. Reports don't include your writing, your email or your account. We rely on our legitimate interest in keeping the game working. You can turn them off in **Settings → Privacy**.
+
 ## How we use your information
 
-Only to run the game: to sign you in, save and sync your shire, check purchases, and answer you when you contact us. We don't use it for advertising, we don't build profiles of you, and we don't sell or rent it to anyone.
+To run the game: to sign you in, save and sync your shire, check purchases, fix problems, and answer you when you contact us. If you agreed to share usage data, we also use it to decide what to improve. We don't use it for advertising, we don't build profiles of you, and we don't sell or rent it to anyone.
 
 ## Who else handles your information
 
@@ -49,6 +60,8 @@ We use these service providers, who process information only so InkShire can wor
 - **Supabase**: our database, sign-in and server. Your account and synced shire are stored here.
 - **RevenueCat**: checks and records purchases.
 - **Resend**: sends sign-in code emails.
+- **PostHog**: stores usage data, if you agreed to share it.
+- **Sentry**: receives crash reports.
 - **Zoho**: hosts our support inbox. If you email us, your message is stored there.
 - **Google and Apple**: if you choose to sign in with them, and as the stores that process your payments.
 
@@ -58,7 +71,7 @@ Our providers' servers may be in a different country from yours. By using an acc
 
 ## How long we keep it
 
-We keep your account and synced shire for as long as your account exists. When you delete your account, your account, your synced shire and your writing are deleted from our database straight away. Technical logs are kept for a short time only and then deleted.
+We keep your account and synced shire for as long as your account exists. When you delete your account, your account, your synced shire and your writing are deleted from our database straight away. Technical logs are kept for a short time only and then deleted. Usage data and crash reports are kept for a limited time and aren't linked to your account.
 
 Some things outlive a deleted account:
 
@@ -69,6 +82,7 @@ Some things outlive a deleted account:
 ## Your choices and rights
 
 - **Delete your account** in the app: Settings → Delete account. If you can't open the app, see [how to delete your account](delete-account).
+- **Stop sharing usage data or crash reports** in the app: Settings → Privacy.
 - **Ask for a copy** of your information, or ask us to **correct** or **delete** it, by emailing us at the address below.
 - Depending on where you live (for example in the EU, UK or California), you may have further rights under your local law. Email us and we'll help.
 
