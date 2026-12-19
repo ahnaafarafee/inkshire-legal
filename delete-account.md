@@ -15,7 +15,7 @@ Your account is deleted straight away.
 
 ## If you can't open the app
 
-Email **ahnaafrafee@gmail.com** from the email address on your InkShire account, with the subject **"Delete my InkShire account"**. If you signed in with Google or Apple, tell us which one, and write from that account's email address if you can. We'll confirm the account is yours and delete it within 30 days.
+Email **support@playinkshire.com** from the email address on your InkShire account, with the subject **"Delete my InkShire account"**. If you signed in with Google or Apple, tell us which one, and write from that account's email address if you can. We'll confirm the account is yours and delete it within 30 days.
 
 ## What gets deleted
 

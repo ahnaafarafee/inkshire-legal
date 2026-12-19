@@ -4,7 +4,7 @@ title: InkShire Privacy Policy
 
 # InkShire Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 19 December 2026
 
 InkShire is a journaling game made by Ahnaf Al Rafi, an independent developer in Bangladesh ("we", "us"). This policy explains what InkShire stores, why, and what you can do about it. It covers InkShire on Android, iPhone and the web.
 
@@ -49,6 +49,7 @@ We use these service providers, who process information only so InkShire can wor
 - **Supabase**: our database, sign-in and server. Your account and synced shire are stored here.
 - **RevenueCat**: checks and records purchases.
 - **Resend**: sends sign-in code emails.
+- **Zoho**: hosts our support inbox. If you email us, your message is stored there.
 - **Google and Apple**: if you choose to sign in with them, and as the stores that process your payments.
 
 We may also share information if the law requires it, for example in response to a valid court order.
@@ -87,4 +88,4 @@ If we change this policy, we'll update this page and the date at the top. If a c
 
 ## Contact
 
-[ahnaafrafee@gmail.com](mailto:ahnaafrafee@gmail.com)
+[support@playinkshire.com](mailto:support@playinkshire.com)
